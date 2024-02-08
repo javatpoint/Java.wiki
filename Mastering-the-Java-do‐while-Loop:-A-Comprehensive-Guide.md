@@ -1,7 +1,7 @@
 ## Java do-while Loop: A Comprehensive Guide
 
 In the vast realm of programming, loops play a fundamental role in executing repetitive tasks efficiently. Among the various loop constructs available in Java, the do-while loop stands out for its unique characteristics and versatile applications. In this blog post, we'll delve into the intricacies of the [Java do-while loop](https://www.javatpoint.com/java-do-while-loop), providing comprehensive examples and insights to help you harness its power in your programming endeavors.
-![Java Do While Loop](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.examtray.com%2Fjava%2Flast-minute-java-do-while-break-continue-tutorial&psig=AOvVaw2tANyvmg7xAO669jetixsv&ust=1707470848297000&source=images&cd=vfe&opi=89978449&ved=0CBMQjRxqFwoTCOj2qd22m4QDFQAAAAAdAAAAABAE)
+![Java Do While Loop](https://www.examtray.com/sites/default/files/styles/wordpress_800x460/public/2019-06/java-do-while-loop.jpg?itok=1LrfQ3V8)
 
 ### Understanding the Java do-while Loop
 
