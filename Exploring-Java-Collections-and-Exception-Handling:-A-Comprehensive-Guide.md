@@ -3,7 +3,7 @@
 In the world of [Java programming](https://www.javatpoint.com/java-tutorial), understanding collections and exception handling is fundamental to building robust and efficient applications. 
 In this article, we'll delve into these key concepts, exploring what collections are, how exception handling works in Java, and how you can leverage these features to write better code.
 
-https://miro.medium.com/v2/resize:fit:693/1*ugchtd6omTZ_kmunf2SroQ.png
+![Collection in Java](https://miro.medium.com/v2/resize:fit:828/format:webp/1*ugchtd6omTZ_kmunf2SroQ.png)
 
 ### Java Collections:
 
