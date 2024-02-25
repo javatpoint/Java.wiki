@@ -15,7 +15,7 @@ Regular expressions provide a powerful way to define custom patterns for string 
 `String str = "apple,banana,orange";`
 `String[] fruits = str.split(","); // Splitting based on comma`
 
-Handling Complex Splitting Scenarios:
+**Handling Complex Splitting Scenarios:**
 
 Regex allows you to handle more complex splitting scenarios, such as splitting based on multiple delimiters, splitting with a limit, or splitting while preserving delimiters. By leveraging regex features like character classes, quantifiers, and alternation, you can create flexible and robust splitting patterns to meet your specific requirements.
 
@@ -24,7 +24,7 @@ Regex allows you to handle more complex splitting scenarios, such as splitting b
 `String str = "apple,banana;orange";`
 `String[] fruits = str.split("[,;]"); // Splitting based on comma or semicolon`
 
-Using Regular Expressions Directly:
+**Using Regular Expressions Directly:**
 
 In some cases, you may need to perform more advanced string manipulation operations that go beyond simple splitting. In such cases, you can use regular expressions directly to search for patterns, extract substrings, or replace parts of a string.
 
@@ -39,4 +39,4 @@ String splitting and regular expressions are powerful tools in the Java develope
 
 Whether you're parsing CSV files, tokenizing text, or extracting data from strings, string splitting with regex in Java offers a versatile and efficient solution. So, roll up your sleeves, dive into the world of string manipulation, and unleash the full potential of Java's string handling capabilities!
 
-Learn Java Regular Expressions in Detail with Javatpoint: Experiment with string splitting and regular expressions in your Java projects. Explore different splitting scenarios and regex patterns to deepen your understanding and refine your skills.
+[Learn Java Regular Expressions](https://www.javatpoint.com/java-regex) in Detail with Javatpoint: Experiment with string splitting and regular expressions in your Java projects. Explore different splitting scenarios and regex patterns to deepen your understanding and refine your skills.
