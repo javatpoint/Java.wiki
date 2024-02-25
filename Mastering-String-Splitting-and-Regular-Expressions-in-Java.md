@@ -10,33 +10,33 @@ The split() method in Java is used to split a string into an array of substrings
 
 Regular expressions provide a powerful way to define custom patterns for string splitting. For example, if you want to split a string based on commas, you can use the regex pattern , as the delimiter. Similarly, if you want to split a string based on multiple delimiters, you can specify a regex pattern that matches any of those delimiters.
 
-Example:
+**Example:**
 
+`String str = "apple,banana,orange";`
+`String[] fruits = str.split(","); // Splitting based on comma`
 
-String str = "apple,banana,orange";
-String[] fruits = str.split(","); // Splitting based on comma
 Handling Complex Splitting Scenarios:
 
 Regex allows you to handle more complex splitting scenarios, such as splitting based on multiple delimiters, splitting with a limit, or splitting while preserving delimiters. By leveraging regex features like character classes, quantifiers, and alternation, you can create flexible and robust splitting patterns to meet your specific requirements.
 
-Example:
+**Example:**
 
+`String str = "apple,banana;orange";`
+`String[] fruits = str.split("[,;]"); // Splitting based on comma or semicolon`
 
-String str = "apple,banana;orange";
-String[] fruits = str.split("[,;]"); // Splitting based on comma or semicolon
 Using Regular Expressions Directly:
 
 In some cases, you may need to perform more advanced string manipulation operations that go beyond simple splitting. In such cases, you can use regular expressions directly to search for patterns, extract substrings, or replace parts of a string.
 
-Example:
+**Example:**
 
+`String str = "apple123banana456orange";`
+`String[] numbers = str.split("\\D+"); // Splitting based on non-digit characters`
 
-String str = "apple123banana456orange";
-String[] numbers = str.split("\\D+"); // Splitting based on non-digit characters
-Conclusion:
+**Conclusion:**
 
 String splitting and regular expressions are powerful tools in the Java developer's toolkit, enabling efficient and flexible string manipulation. By mastering the split() method and understanding how to use regex patterns effectively, you can handle a wide range of string processing tasks with ease.
 
 Whether you're parsing CSV files, tokenizing text, or extracting data from strings, string splitting with regex in Java offers a versatile and efficient solution. So, roll up your sleeves, dive into the world of string manipulation, and unleash the full potential of Java's string handling capabilities!
 
-[Your Call to Action: Experiment with string splitting and regular expressions in your Java projects. Explore different splitting scenarios and regex patterns to deepen your understanding and refine your skills.]
+Learn Java Regular Expressions in Detail with Javatpoint: Experiment with string splitting and regular expressions in your Java projects. Explore different splitting scenarios and regex patterns to deepen your understanding and refine your skills.
